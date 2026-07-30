@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luis Carlos Velasquez — Full-Stack & AI Engineer</title>
+<style>
+  :root {
+    --cyan: hsl(187, 74%, 38%);
+    --purple: hsl(270, 70%, 55%);
+    --bg: #ffffff;
+    --card: #f7f8fa;
+    --ink: #1a1d21;
+    --muted: #5a6470;
+    --line: #e6e8ec;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --cyan: hsl(187, 74%, 52%);
+      --purple: hsl(270, 80%, 72%);
+      --bg: #0f1216;
+      --card: #171b21;
+      --ink: #e8eaed;
+      --muted: #9aa4b0;
+      --line: #262b32;
+    }
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg); color: var(--ink);
+    line-height: 1.6; font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 820px; margin: 0 auto; padding: 48px 22px 64px; }
+  header { margin-bottom: 8px; }
+  h1 { font-size: clamp(28px, 6vw, 40px); font-weight: 800; letter-spacing: -0.02em; }
+  .role { font-size: clamp(15px, 3.5vw, 18px); font-weight: 600; color: var(--purple); margin-top: 4px; }
+  .rule { height: 3px; margin: 16px 0; border-radius: 3px;
+    background: linear-gradient(to right, var(--cyan), var(--purple)); }
+  .contact { font-size: 14px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 6px 14px; }
+  .contact a { color: var(--cyan); text-decoration: none; }
+  .contact a:hover { text-decoration: underline; }
+  .intro { font-size: 17px; margin: 22px 0 8px; }
+  .cta { display: inline-block; margin: 18px 0 8px; padding: 11px 22px;
+    background: linear-gradient(to right, var(--cyan), var(--purple));
+    color: #fff; font-weight: 700; text-decoration: none; border-radius: 8px; font-size: 15px; }
+  .cta:hover { opacity: 0.92; }
+  h2 { font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em;
+    color: var(--cyan); margin: 40px 0 14px; }
+  .project { background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+    padding: 18px 20px; margin-bottom: 14px; }
+  .p-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+  .p-name { font-size: 18px; font-weight: 700; }
+  .p-badge { font-size: 11px; font-weight: 700; color: var(--purple);
+    border: 1px solid var(--purple); border-radius: 5px; padding: 2px 8px; white-space: nowrap; }
+  .p-tech { font-size: 13px; color: var(--cyan); font-weight: 600; margin: 6px 0 8px; }
+  .p-desc { font-size: 15px; color: var(--ink); }
+  .p-link { font-size: 13px; margin-top: 6px; }
+  .p-link a { color: var(--cyan); text-decoration: none; }
+  ul.kit { list-style: none; }
+  ul.kit li { font-size: 15px; margin-bottom: 8px; padding-left: 18px; position: relative; }
+  ul.kit li::before { content: "▹"; color: var(--cyan); position: absolute; left: 0; }
+  ul.kit b { color: var(--ink); }
+  footer { margin-top: 44px; padding-top: 18px; border-top: 1px solid var(--line);
+    font-size: 14px; color: var(--muted); }
+  footer a { color: var(--cyan); text-decoration: none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Luis Carlos Velasquez</h1>
+    <div class="role">Full-Stack &amp; AI Engineer</div>
+    <div class="rule"></div>
+    <div class="contact">
+      <span>Barranquilla, Colombia</span>
+      <a href="https://github.com/vrdevelopersco">github.com/vrdevelopersco</a>
+      <a href="https://linkedin.com/in/luis-carlos-velasquez-75a11119">LinkedIn</a>
+      <a href="mailto:luigivsf@gmail.com">luigivsf@gmail.com</a>
+    </div>
+  </header>
+
+  <p class="intro">
+    Full-stack engineer with an AI-first workflow who designs, builds, and ships complete products to
+    production — independently. I integrate LLMs (OpenAI, Anthropic, Gemini, local Ollama) and automation
+    into real systems, own API and webhook integrations across SaaS platforms, and act as the technical
+    partner who turns business problems into architecture.
+  </p>
+
+  <a class="cta" href="portfolio.pdf">↓ Download full portfolio (PDF)</a>
+
+  <h2>Featured Projects</h2>
+
+  <div class="project">
+    <div class="p-head"><span class="p-name">Fintech Credit Platform (Full-Stack)</span><span class="p-badge">Client Project</span></div>
+    <div class="p-tech">React 19 · Node.js/Express · PostgreSQL · OCI · Cloudflare · WhatsApp (Baileys) · SIIGO</div>
+    <div class="p-desc">
+      A credit-management platform built from scratch: origination, disbursement, collections, accounting,
+      a client self-service portal, and a B2B employer-payroll portal — under 7-role RBAC. Integrated an
+      <b>AI signals panel</b>, <b>WhatsApp automation with OTP digital signature</b>, SIIGO accounting export,
+      and real biometric KYC + SARLAFT screening. Runs on a $0/month hybrid-cloud topology (OCI + Cloudflare
+      zero-trust tunnel) with all inbound ports closed, structured as a modular monolith with extracted workers.
+      Colombian regulatory compliance (SARLAFT, Habeas Data, PCI DSS, SFC) from day one.
+    </div>
+  </div>
+
+  <div class="project">
+    <div class="p-head"><span class="p-name">AI-Driven Medical CRM</span><span class="p-badge">Technical Director — US healthtech (Remote)</span></div>
+    <div class="p-tech">Python · AI integration</div>
+    <div class="p-desc">
+      Designed and delivered an AI-driven solution for a Medical CRM for a U.S. healthtech company, remotely —
+      integrating AI modules in Python to enhance data processing, and leading the team as technical partner.
+    </div>
+  </div>
+
+  <div class="project">
+    <div class="p-head"><span class="p-name">Operational Management Platform (ERP)</span><span class="p-badge">Production — 2,016+ solo dev hours</span></div>
+    <div class="p-tech">Python · Node.js · Chrome/Firefox MV3 extension</div>
+    <div class="p-desc">
+      A custom platform built from zero centralizing 60M+ records — attendance, sales, KPIs, payroll — live in
+      production. <b>Integrated AI tools and automation into operational workflows, cutting manual processes
+      30% and improving incident-response speed 40%.</b>
+    </div>
+  </div>
+
+  <div class="project">
+    <div class="p-head"><span class="p-name">gemini-desktop-mac</span><span class="p-badge">Open Source · MIT</span></div>
+    <div class="p-tech">Electron · macOS</div>
+    <div class="p-desc">Desktop companion app for Gemini AI on macOS.</div>
+    <div class="p-link"><a href="https://github.com/vrdevelopersco">github.com/vrdevelopersco →</a></div>
+  </div>
+
+  <div class="project">
+    <div class="p-head"><span class="p-name">DNC Sales Processor</span><span class="p-badge">Production</span></div>
+    <div class="p-tech">Python · HTML</div>
+    <div class="p-desc">Automation tool for Do-Not-Call and suppression-list processing over operational data, in production use.</div>
+    <div class="p-link"><a href="https://github.com/vrdevelopersco">github.com/vrdevelopersco →</a></div>
+  </div>
+
+  <div class="project">
+    <div class="p-head"><span class="p-name">LiDAR Vision Assistant for the Visually Impaired</span><span class="p-badge">R&amp;D Prototype</span></div>
+    <div class="p-tech">Raspberry Pi · Garmin LiDAR · on-device AI</div>
+    <div class="p-desc">On-device AI prototype with haptic and audio feedback for navigation assistance.</div>
+    <div class="p-link"><a href="https://github.com/vrdevelopersco/lidar-vision-impaired">github.com/vrdevelopersco/lidar-vision-impaired →</a></div>
+  </div>
+
+  <h2>AI &amp; Automation Toolkit</h2>
+  <ul class="kit">
+    <li><b>LLM integration:</b> OpenAI/GPT, Anthropic/Claude, Google Gemini, Ollama (local)</li>
+    <li><b>AI-first development:</b> Claude Code, OpenCode — daily operational tooling</li>
+    <li><b>Automation &amp; integration:</b> REST APIs, webhooks, SaaS connectivity (SIIGO, WhatsApp/Baileys, Google Maps), background workers &amp; scheduled jobs</li>
+    <li><b>Stack:</b> Python · JavaScript · Node.js/Express · React · PostgreSQL · AWS/OCI · Cloudflare · Docker · Terraform</li>
+  </ul>
+
+  <footer>
+    <a href="portfolio.pdf">Download portfolio (PDF)</a> ·
+    <a href="https://github.com/vrdevelopersco">GitHub</a> ·
+    <a href="https://linkedin.com/in/luis-carlos-velasquez-75a11119">LinkedIn</a>
+  </footer>
+</div>
+</body>
+</html>
